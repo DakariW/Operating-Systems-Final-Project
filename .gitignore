@@ -1,0 +1,27 @@
+# build output (never commit binaries)
+build*/
+cmake-build-*/
+chat_server
+chat_client
+*.o
+
+# secrets: service-account keys, env files, TLS private keys (Step 4 / Step 7)
+*.json
+.env
+certs/*.key
+*.pem
+*.key
+*.crt
+
+# user accounts (password hashes)
+users.txt
+
+# log service output
+chat.log
+
+# test logs
+tests/out/
+results/
+
+# each client remembers server certificates
+certs/known_servers.txt
